@@ -13,7 +13,7 @@ Node layout is diagramed on [here](https://viewer.diagrams.net/?highlight=154734
 ### Action: Navigation Engine
 * Goal: Path
   * Message Type: `std_msgs/String`
-  * Possible Values:
+  * Possible Value:
     * `"/home/beagle/path/aroundLake.csv"`
 * Feedback: % Completed of Path
   * Message Type: `std_msgs/Float32`
@@ -38,10 +38,15 @@ Node layout is diagramed on [here](https://viewer.diagrams.net/?highlight=154734
   * `True` (E-Stop Engaged)
   * `False` (Normal Operation)
 
-### Topic: `/user/throttle`
+### Topic: `/user/manual/throttle`
 * Message Type: `roboat_pkg/msg/ThrustVector2`
-* Possible Values:
+* Possible Value:
   * <LeftThrustFloat32, RightThrustFloat32>
+
+### Topic: `/user/auto/path`
+* Message Type: `std_msgs/String`
+  * Possible Value:
+    * `"/home/beagle/path/aroundLake.csv"`
 
 ### Topic: `/thrust/throttle`
 * Message Type: `roboat_pkg/msg/ThrustVector`
