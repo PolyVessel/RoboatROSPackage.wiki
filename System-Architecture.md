@@ -40,16 +40,20 @@ Node layout is diagramed on [here](https://viewer.diagrams.net/?highlight=154734
 
 ### Topic: `/user/manual/throttle`
 * Message Type: `roboat_pkg/msg/ThrustVector2`
-* Possible Value:
-  * <LeftThrustFloat32, RightThrustFloat32>
+* Possible Values:
+  * <0.5, 0.5> (Thrust at half power straight)
+  * <0,0> (Motors off)
 
 ### Topic: `/user/auto/path`
 * Message Type: `std_msgs/String`
-  * Possible Value:
-    * `"/home/beagle/path/aroundLake.csv"`
+* Possible Value:
+  * `"/home/beagle/path/aroundLake.csv"`
 
 ### Topic: `/thrust/throttle`
 * Message Type: `roboat_pkg/msg/ThrustVector`
+* Possible Values:
+  * <0.5, 0.5> (Thrust at half power straight)
+  * <0,0> (Motors off)
 
 ### Topic: `/sensor/gps_info`
 * Message Type: `roboat_pkg/msg/GPSInfo`
