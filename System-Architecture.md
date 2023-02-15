@@ -32,12 +32,6 @@ Node layout is diagramed on [here](https://viewer.diagrams.net/?highlight=154734
   * `"MANUAL"`
   * `"AUTO"`
 
-### Topic: `/e_stop`
-* Message Type: `std_msgs/Bool`
-* Possible Values:
-  * `True` (E-Stop Engaged)
-  * `False` (Normal Operation)
-
 ### Topic: `/user/manual/throttle`
 * Message Type: `roboat_pkg/msg/ThrustVector2`
 * Possible Values:
@@ -48,6 +42,12 @@ Node layout is diagramed on [here](https://viewer.diagrams.net/?highlight=154734
 * Message Type: `std_msgs/String`
 * Possible Value:
   * `"/home/beagle/path/aroundLake.csv"`
+
+### Topic: `/e_stop`
+* Message Type: `std_msgs/Bool`
+* Possible Values:
+  * `True` (E-Stop Engaged)
+  * `False` (Normal Operation)
 
 ### Topic: `/thrust/throttle`
 * Message Type: `roboat_pkg/msg/ThrustVector`
