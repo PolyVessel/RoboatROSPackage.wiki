@@ -14,12 +14,12 @@ Node layout is diagramed on [here](https://viewer.diagrams.net/?highlight=154734
 * Goal: Path
   * Message Type: `std_msgs/String`
   * Possible Values:
-    * "/home/beagle/path/aroundLake.csv"
+    * `"/home/beagle/path/aroundLake.csv"`
 * Feedback: % Completed of Path
   * Message Type: `std_msgs/Float32`
   * Possible Values:
-    * 0.5 (50% Completed)
-    * 0.995 (99.5% Completed, 100% is not possible, since action will complete once we complete path)
+    * `0.5` (50% Completed)
+    * `0.995` (99.5% Completed, 100% is not possible, since action will complete once we complete path)
 * Result: None
 
 
@@ -28,15 +28,15 @@ Node layout is diagramed on [here](https://viewer.diagrams.net/?highlight=154734
 ### Topic: `/user/command`
 * Message Type: `std_msgs/String`
 * Possible Values:
-  * "STOP"
-  * "MANUAL"
-  * "AUTO"
+  * `"STOP"`
+  * `"MANUAL"`
+  * `"AUTO"`
 
 ### Topic: `/e_stop`
 * Message Type: `std_msgs/Bool`
 * Possible Values:
-  * True (E-Stop Engaged)
-  * False (Normal Operation)
+  * `True` (E-Stop Engaged)
+  * `False` (Normal Operation)
 
 ### Topic: `/user/throttle`
 * Message Type: `roboat_pkg/msg/ThrustVector2`
